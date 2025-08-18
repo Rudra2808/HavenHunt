@@ -73,7 +73,7 @@ Before you begin, ensure you have met the following requirements:
      python manage.py runserver
      ```
 
-   The Django API should now be accessible at http://localhost:8000/api/student/.
+   The Django API should now be accessible at http://localhost:8000//api/student/.
 
 4. Set up the React frontend:
 
@@ -105,7 +105,7 @@ Before you begin, ensure you have met the following requirements:
 
 3. The data you entered will be displayed on the same page.
 
-4. To view the data in the Django Rest Framework, visit http://localhost:8000/api/student/ in your browser or use an API client like [Postman](https://www.postman.com/).
+4. To view the data in the Django Rest Framework, visit http://localhost:8000//api/student/ in your browser or use an API client like [Postman](https://www.postman.com/).
 
 ## License
 
